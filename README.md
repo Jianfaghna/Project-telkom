@@ -146,7 +146,7 @@ python app_flask.py
 Buka [http://127.0.0.1:5000](http://127.0.0.1:5000) pada komputer server.
 Cara ini menjalankan server bawaan Flask untuk pengembangan/pengujian.
 
-### Melalui peluncur Windows
+### Melalui launcher Windows
 
 Jalankan `start_filterin.bat` dari folder utama, atau klik dua kali berkasnya.
 Peluncur menggunakan Waitress pada port 5000 dan memakai `venv` bila tersedia.
