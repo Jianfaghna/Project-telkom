@@ -52,12 +52,12 @@ Rincian implementasi setiap fitur tersedia pada [Peta Fitur](docs/PETA_FITUR.md)
 ## Teknologi dan alur data
 
 - **Backend:** Python dan Flask.
-- **Antarmuka:** template Jinja2, HTML, CSS, JavaScript, Bootstrap, dan Chart.js.
+- **Frontend:** template Jinja2, HTML, CSS, JavaScript, Bootstrap, dan Chart.js.
 - **Pengolahan berkas/data:** Pandas dan pustaka Excel.
 - **Sumber operasional:** Google Sheets melalui Google Sheets API.
 - **Penyimpanan pendukung:** MySQL untuk akun, audit log, penguncian edit,
   keaktifan pengguna, metadata sinkronisasi, cache, dan fitur pendukung lainnya.
-- **Peluncur server Windows:** Waitress melalui `start_filterin.bat`.
+- **Launcher server Windows:** Waitress melalui `start_filterin.bat`.
 
 Pengguna mengakses FilterIN melalui browser. Flask menyajikan halaman dan
 memproses permintaan dengan membaca atau memperbarui Google Sheets serta
@@ -80,7 +80,7 @@ Perintah di bawah menggunakan PowerShell dari folder utama repositori.
 
 ## Instalasi
 
-### 1. Siapkan lingkungan Python
+### 1. Siapkan Environtment Python
 
 ```powershell
 python -m venv venv
